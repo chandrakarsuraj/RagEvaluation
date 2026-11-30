@@ -1,0 +1,28 @@
+[project]
+name = "ragevaluation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "chandrakarsuraj", email = "sun003light@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "deepeval>=2.5.5",
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.8.5",
+    "langchain-openai>=1.8.5",
+    "pathlib>=1.0.1",
+    "pymupdf>=2.2",
+    "pypdf>=7.2.0",
+    "python-dotenv>=1.2.4",
+    "rich>=15.0.0",
+]
+
+[project.scripts]
+ragevaluation = "ragevaluation:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
